@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jesan-hr.github.io/JESAN-HR/"><img src="assets/living-portrait.gif" width="1000" alt="Jesan's animated ASCII portrait and terminal profile, displaying university, research interests and public GitHub statistics." /></a>
+  <a href="https://jesan-hr.github.io/JESAN-HR/"><img src="assets/terminal.gif" width="1000" alt="Jesan's animated ASCII portrait and terminal profile, displaying university, research interests and public GitHub statistics." /></a>
 </p>
 <p align="center"><a href="https://jesan-hr.github.io/JESAN-HR/"><strong>Open interactive portrait → move your cursor to create waves</strong></a></p>
 
@@ -22,8 +22,7 @@ I'm **MD Habibur Rahman Jesan**, a Computer Science and Engineering student at D
 | [Academicx-TSK](https://github.com/JESAN-HR/Academicx-TSK) | Academic productivity and organization app |
 | [COMPITIVE-PROGRAMMING](https://github.com/JESAN-HR/COMPITIVE-PROGRAMMING) | Competitive programming practice |
 | [MAYA-AI](https://github.com/JESAN-HR/MAYA-AI) | MAYA AI - Mental Health Assistant |
-| [ONLINE-EXAMINATION-MANAGEMENT-SYSTEM
-](https://github.com/JESAN-HR/ONLINE-EXAMINATION-MANAGEMENT-SYSTEM) | A comprehensive full-stack web application for managing online examinations built with PHP, MySQL, and Bootstrap 5. |
+| [ONLINE-EXAMINATION-MANAGEMENT-SYSTEM](https://github.com/JESAN-HR/ONLINE-EXAMINATION-MANAGEMENT-SYSTEM) | A comprehensive full-stack web application for managing online examinations built with PHP, MySQL, and Bootstrap 5. |
 
 [Academic portfolio](https://jesan-hr.github.io/ACADEMIC-PORTFOLIO/) · [All repositories](https://github.com/JESAN-HR?tab=repositories)
 
