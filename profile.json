@@ -1,0 +1,28 @@
+{
+  "username": "JESAN-HR",
+  "name": "MD HABIBUR RAHMAN JESAN",
+  "role": "CSE undergraduate · Aspiring AI/ML researcher",
+  "university": "Daffodil International University",
+  "location": "Dhaka, Bangladesh",
+  "focus": "Computer vision & medical imaging",
+  "thesis": "Retinal disease classification",
+  "tagline": "life is a great teacher",
+  "quote_bn": "রহস্য সবসময়ই সুন্দর !!",
+  "quotes_url": "https://sites.google.com/view/hr-jesan/special-quotes",
+  "portfolio": "https://jesan-hr.github.io/ACADEMIC-PORTFOLIO/",
+  "accounts": {
+    "Google Scholar": "https://scholar.google.com/citations?user=LiG-uCYAAAAJ&hl=en",
+    "ResearchGate": "https://www.researchgate.net/profile/Habibur-Jesan",
+    "ORCID": "https://orcid.org/0009-0007-3886-9042",
+    "GitHub": "https://github.com/JESAN-HR",
+    "Codeforces": "https://codeforces.com/profile/alpha545",
+    "beecrowd": "https://judge.beecrowd.com/en/profile/921324",
+    "LinkedIn": "https://www.linkedin.com/in/jesan123/",
+    "Google Play": "https://play.google.com/store/apps/dev?id=8746583239549526446",
+    "Email": "mailto:habibur.rahman.jesan@gmail.com"
+  },
+  "stats": {
+    "public_repos": 24,
+    "starred": 22
+  }
+}
